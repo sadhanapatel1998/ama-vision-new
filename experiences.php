@@ -1,4 +1,5 @@
 <?php $title = 'Experiences & Activations | AMA Vision';
+$desc = 'Brand activations, experiential zones, mall and retail moments, launches, and interactive audience engagement formats produced by AMA Vision.';
 include 'includes/header.php';
 $heroTitle = 'Experiences';
 $heroSub = 'Brand activations, experiential formats, mall and retail moments, launches and audience engagement.';

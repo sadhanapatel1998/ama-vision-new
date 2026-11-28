@@ -1,4 +1,5 @@
 <?php $title = 'About AMA Vision | Creative Production Company, Delhi-NCR';
+$desc = 'Learn about AMA Vision — an integrated creative production partner in Delhi-NCR delivering end-to-end event production, films, digital content, and Pan-India execution.';
 include 'includes/header.php';
 $heroTitle = 'About AMA Vision';
 $heroSub = 'One partner. One workflow. One accountable team — from idea and planning to production, post-production, delivery and distribution.';

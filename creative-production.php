@@ -1,5 +1,6 @@
 <?php
 $title = 'Creative Production | AMA Vision';
+$desc = 'Creative production services by AMA Vision — concept development, creative direction, visual treatment, storyboarding, and production planning.';
 include 'includes/header.php';
 ?>
 

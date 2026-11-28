@@ -1,5 +1,6 @@
 <?php
 $title = 'Experiences & Activations | AMA Vision';
+$desc = 'Interactive brand activations, experiential zones, product launches, and audience engagement formats designed by AMA Vision for live rooms and social media.';
 include 'includes/header.php';
 ?>
 

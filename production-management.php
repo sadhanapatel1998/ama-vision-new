@@ -1,5 +1,6 @@
 <?php
 $title = 'Production Management | AMA Vision';
+$desc = 'End-to-end production management by AMA Vision — crew, equipment, vendor coordination, logistics, and on-ground quality control across India.';
 include 'includes/header.php';
 ?>
 

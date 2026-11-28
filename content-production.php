@@ -1,5 +1,6 @@
 <?php
 $title = 'Content Production | AMA Vision';
+$desc = 'Brand films, photography, event coverage, and social-first video packages by AMA Vision — one shoot planned to feed every digital platform.';
 include 'includes/header.php';
 ?>
 

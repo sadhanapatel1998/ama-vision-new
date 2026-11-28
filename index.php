@@ -1,5 +1,6 @@
 <?php
 $title = 'AMA Vision | Creative Production, Events, Films & Digital Content';
+$desc = 'AMA Vision is a Delhi-NCR based creative production company with Pan-India execution across events, brand films, digital content, post-production, and experiences.';
 include 'includes/header.php';
 ?>
 <!-- ================= HERO ================= -->
@@ -22,8 +23,8 @@ include 'includes/header.php';
         <p class="hero-sub">AMA Vision turns ideas into high-impact productions, experiences and content — from concept
             to execution.</p>
         <div class="hero-ctas">
-            <a href="contact.php" class="btn btn-primary">Start a Project <span class="arrow">→</span></a>
-            <a href="work.php" class="btn btn-ghost">View Our Work</a>
+            <a href="contact" class="btn btn-primary">Start a Project <span class="arrow">→</span></a>
+            <a href="work" class="btn btn-ghost">View Our Work</a>
         </div>
         <div class="hero-ticker">
             <div class="track">
@@ -99,7 +100,7 @@ include 'includes/header.php';
             <h2>ONE VISION.<br><span class="grey">COMPLETE EXECUTION.</span></h2>
         </div>
         <div class="services-list" id="servicesList"></div>
-        <div style="margin-top:40px"><a href="services.php" class="btn btn-gold">Explore all services <span
+        <div style="margin-top:40px"><a href="services" class="btn btn-gold">Explore all services <span
                     class="arrow">→</span></a></div>
     </div>
 </section>
@@ -231,7 +232,7 @@ include 'includes/header.php';
 
 
         <!-- VIEW ALL WORK -->
-        <div style="margin-top:40px"><a href="work.php" class="btn btn-ghost">View all work</a></div>
+        <div style="margin-top:40px"><a href="work" class="btn btn-ghost">View all work</a></div>
 
     </div>
 </section>
@@ -311,7 +312,7 @@ include 'includes/header.php';
                         Week, GRIDCON, government documentary work, corporate events, brand campaigns and lifestyle
                         productions.</p>
                 </div>
-                <div class="founder-quote">"Great ideas deserve great execution."<a href="about.php"
+                <div class="founder-quote">"Great ideas deserve great execution."<a href="about"
                         class="btn btn-ghost" style="margin-top:30px">About AMA Vision</a></div>
             </div>
         </div>
@@ -325,7 +326,7 @@ include 'includes/header.php';
         <h2 class="reveal reveal-delay-1"
             style="font-size:clamp(30px,4.6vw,54px); text-transform:uppercase; margin-top:18px;">BUILT TO DELIVER.</h2>
         <div class="client-wall reveal reveal-delay-2" id="clientWall"></div>
-        <div style="margin-top:30px"><a href="clients.php" class="btn btn-ghost">Client &amp; brand ecosystem</a></div>
+        <div style="margin-top:30px"><a href="clients" class="btn btn-ghost">Client &amp; brand ecosystem</a></div>
     </div>
 </section>
 
@@ -340,7 +341,7 @@ include 'includes/header.php';
             to lifestyle, retail and entertainment.</p>
         <div class="ww-grid reveal reveal-delay-2">
             <?php foreach ($INDUSTRIES as $n => $i): ?>
-                <a href="industries.php" class="ww-tile<?= $n === 0 ? ' big' : '' ?>"
+                <a href="industries" class="ww-tile<?= $n === 0 ? ' big' : '' ?>"
                     style="background-image:url('<?= isset($IMG[$i[2]]) ? img($IMG[$i[2]], 800) : img($i[2], 800) ?>')">
                     <span class="ww-no"><?= str_pad($n + 1, 2, '0', STR_PAD_LEFT) ?></span>
                     <div>
@@ -350,7 +351,7 @@ include 'includes/header.php';
                 </a>
             <?php endforeach; ?>
         </div>
-        <div style="margin-top:36px"><a href="industries.php" class="btn btn-ghost">Explore industries</a></div>
+        <div style="margin-top:36px"><a href="industries" class="btn btn-ghost">Explore industries</a></div>
     </div>
 </section>
 

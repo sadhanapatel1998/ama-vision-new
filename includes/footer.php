@@ -9,8 +9,8 @@ require_once __DIR__ . '/data.php';
     <p class="reveal reveal-delay-1">Let's bring your vision to life — from the first conversation to the final frame.
     </p>
     <div class="cta-buttons reveal reveal-delay-2">
-      <a href="contact.php" class="btn btn-gold">Start a Project <span class="arrow">→</span></a>
-      <a href="contact.php" class="btn btn-ghost">Talk to AMA Vision</a>
+      <a href="contact" class="btn btn-gold">Start a Project <span class="arrow">→</span></a>
+      <a href="contact" class="btn btn-ghost">Talk to AMA Vision</a>
     </div>
   </div>
 </section>
@@ -26,19 +26,19 @@ require_once __DIR__ . '/data.php';
         <div class="footer-col">
           <h4>Company</h4>
           <ul>
-            <li><a href="about.php">About Us</a></li>
-            <li><a href="events.php">Events</a></li>
-            <li><a href="work.php">Work</a></li>
-            <li><a href="clients.php">Clients</a></li>
-            <li><a href="industries.php">Industries</a></li>
-            <li><a href="contact.php">Contact</a></li>
+            <li><a href="about">About Us</a></li>
+            <li><a href="events">Events</a></li>
+            <li><a href="work">Work</a></li>
+            <li><a href="clients">Clients</a></li>
+            <li><a href="industries">Industries</a></li>
+            <li><a href="contact">Contact</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Services</h4>
           <ul>
             <?php foreach ($SERVICES as $k => $s): ?>
-              <li><a href="<?= $k ?>.php"><?= $s[0] ?></a></li><?php endforeach; ?>
+              <li><a href="<?= $k ?>"><?= $s[0] ?></a></li><?php endforeach; ?>
           </ul>
         </div>
         <div class="footer-col">

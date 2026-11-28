@@ -1,4 +1,6 @@
-<?php $title='Industries | AMA Vision'; include 'includes/header.php';
+<?php $title='Industries | AMA Vision';
+$desc = 'AMA Vision serves 15+ industries including government, energy, corporate, real estate, education, FMCG, technology, fashion, retail, and global summits.';
+include 'includes/header.php';
 $heroTitle='Built for Different Worlds'; $crumb='Industries'; $heroSub='15+ industries, one production discipline.'; $heroImg='conf2'; include 'includes/page-hero.php'; ?>
 <section class="section"><div class="wrap">
   <div class="eyebrow reveal">Industries &amp; sectors</div>

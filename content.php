@@ -1,4 +1,5 @@
 <?php $title = 'Content & Digital Production | AMA Vision';
+$desc = 'End-to-end content and digital production by AMA Vision — from brief and storytelling to shoot, editing, reels, and multi-platform distribution.';
 include 'includes/header.php';
 $heroTitle = 'Content &amp; Digital';
 $crumb = 'Content &amp; Digital';

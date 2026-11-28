@@ -1,4 +1,5 @@
 <?php $title = 'Events | AMA Vision — Event Production & Execution';
+$desc = 'Execution-led event production by AMA Vision — corporate conferences, government summits, exhibitions, product launches, stage, AV, and live show-day content.';
 include 'includes/header.php';
 $heroTitle = 'One Vision. Complete Execution.';
 $crumb = 'Events';

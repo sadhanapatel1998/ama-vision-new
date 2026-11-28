@@ -1,5 +1,6 @@
 <?php
 $title = 'Event Production & Execution | AMA Vision';
+$desc = 'Execution-led event production by AMA Vision — corporate conferences, government summits, exhibitions, stage, AV, and live show-day content.';
 include 'includes/header.php';
 ?>
 

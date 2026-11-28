@@ -1,4 +1,5 @@
 <?php $title = 'Clients | AMA Vision';
+$desc = 'Discover AMA Vision clients and brand ecosystem — from government summits and energy conferences to corporate enterprises and luxury experiences.';
 include 'includes/header.php';
 $heroTitle = 'Client &amp; Brand Ecosystem';
 $crumb = 'Clients';

@@ -1,5 +1,6 @@
 <?php
 $title = 'Services | AMA Vision';
+$desc = 'Explore AMA Vision services: event production, creative direction, content production, post-production, brand experiences, and end-to-end production management.';
 include 'includes/header.php';
 $heroTitle = 'Our Services';
 $heroSub = 'Event production, creative production, content, post-production, experiences and production management — under one roof.';

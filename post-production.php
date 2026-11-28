@@ -1,5 +1,6 @@
 <?php
 $title = 'Post-Production | AMA Vision';
+$desc = 'Professional post-production by AMA Vision — video editing, color grading, sound design, motion graphics, reels, and same-day event edits.';
 include 'includes/header.php';
 ?>
 

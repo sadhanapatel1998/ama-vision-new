@@ -14,6 +14,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   } else $sent = false;
 }
 $title = 'Contact | AMA Vision — Start a Project';
+$desc = 'Get in touch with AMA Vision in Delhi-NCR to discuss your upcoming event production, brand film, digital content, or experiential activation project.';
 include 'includes/header.php';
 $heroTitle = "Let's Build Something Great";
 $crumb = 'Contact';

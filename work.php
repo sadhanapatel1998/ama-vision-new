@@ -1,5 +1,6 @@
 <?php
 $title = 'Work & Case Studies | AMA Vision';
+$desc = 'View AMA Vision portfolio and case studies across G20 Summit, India Energy Week, corporate conferences, brand films, and experiential productions.';
 include 'includes/header.php';
 $heroTitle = 'Work / Case Studies';
 $heroSub = 'Selected productions across government, energy, corporate and experiential environments.';

@@ -1,6 +1,7 @@
 <?php
 $site = [
     'name' => 'AMA Vision',
+    'url' => 'https://amavision.in',
     'email' => 'aman@amavision.in',
     'email2' => 'nitish@amavision.in',
     'instagram' => 'https://www.instagram.com/amavision__/',

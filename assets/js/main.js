@@ -77,7 +77,7 @@ try {
   ];
 
   // Check current page
-  const isWorkPage = window.location.pathname.includes("work.php");
+  const isWorkPage = /\/work(\.php)?\/?$/.test(window.location.pathname);
 
   // Home = only 4
   // Work page = all
